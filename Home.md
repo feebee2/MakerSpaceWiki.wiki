@@ -6,6 +6,47 @@ Ready to create? Request an appointment [online](https://lfpl.org/makerspace)
 
 __You must complete the maker 101 orientation before requesting an appointment__
 
+# Appointment Information
+
+#### WORKSTATIONS AVAILABLE BY APPOINTMENT
+-	Glowforge Laser Cutter
+-	3D printers
+-	Silhouette Cameo Machine
+-	Sewing Machine
+-	Craft Table
+-	Digital Design Software (Adobe Creative Cloud)
+-	Recording Booth
+-	Media Studio
+
+No appointment necessary to use:
+-Laminators
+ 
+-Ellison Machine 
+
+-Button Makers 
+
+simply drop in during appointment hours to use!
+
+#### WEEKLY APPOINTMENT SCHEDULE
+
+SUNDAY: Closed
+
+MONDAY: Closed
+
+TUESDAY: 12:30 - 2:30 PM, 3 - 5 PM
+
+WEDNESDAY: 12:30 - 2:30 PM, 3 - 5 PM, 5:30 - 7:30 PM
+
+THURSDAY: 12:30 - 2:30 PM, 3 - 5 PM
+
+FRIDAY: 9 - 11 AM, 12:30 - 2:30 PM
+
+SATURDAY: 9 - 11 AM, 12:30 - 2:30 PM
+
+*Hours are subject to change*
+
+
+
 
 # Equipment Information
 
