@@ -15,11 +15,11 @@ __You must complete the maker 101 orientation before requesting an appointment__
 
 [3D Printers](https://github.com/feebee2/MakerSpaceWiki/wiki/3d-Printers)
 
-Crafting Table Supplies
+[Crafting Table Supplies](https://github.com/feebee2/MakerSpaceWiki/wiki/Crafting-Table-Supplies)
 
 Media Studio
 
-Button Machines
+Sewing Machine
 
 
 
