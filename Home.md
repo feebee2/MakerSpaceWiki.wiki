@@ -1,0 +1,26 @@
+# Welcome to the Maker Pavilion Wiki
+
+A collaborative workspace for adults and teens ages 13+ to make learn and explore
+
+Ready to create? Request an appointment [online](https://lfpl.org/makerspace)
+
+__You must complete the maker 101 orientation before requesting an appointment__
+
+
+# Equipment Information
+
+Glowforge Laser Cutter
+
+Silhouette Cameo Cutting Machine
+
+3D Printers
+
+Crafting Table Supplies
+
+Media Studio
+
+Button Machines
+
+
+
+
