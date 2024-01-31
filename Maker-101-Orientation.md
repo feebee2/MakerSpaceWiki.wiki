@@ -1,0 +1,3 @@
+# Maker 101
+
+>Before making a Maker Pavilion appointment, you must first complete a Maker Pavilion 101 orientation and submit a signed waiver. Maker Pavilion 101 orientations are offered every Monday at 6:30 PM at the Northeast Regional Library. Registration is not required to attend a Maker Pavilion 101 orientation. If you are unable to attend a Monday evening orientation, email us and we will work with you to schedule a one-on-one orientation.
