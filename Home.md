@@ -13,7 +13,7 @@ __You must complete the maker 101 orientation before requesting an appointment__
 
 [Silhouette Cameo Cutting Machine](https://github.com/feebee2/MakerSpaceWiki/wiki/Silhouette-Cameo-Cutting-Machine)
 
-3D Printers
+[3D Printers](https://github.com/feebee2/MakerSpaceWiki/wiki/3d-Printers)
 
 Crafting Table Supplies
 
