@@ -9,7 +9,7 @@ __You must complete the maker 101 orientation before requesting an appointment__
 
 # Equipment Information
 
-Glowforge Laser Cutter
+[Glowforge Laser Cutter](https://github.com/feebee2/MakerSpaceWiki/wiki/Glowforge-Laser-Cutter)
 
 Silhouette Cameo Cutting Machine
 
