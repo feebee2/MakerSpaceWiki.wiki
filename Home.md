@@ -4,7 +4,7 @@ A collaborative workspace for adults and teens ages 13+ to make learn and explor
 
 Ready to create? Request an appointment [online](https://lfpl.org/makerspace)
 
-__You must complete the maker 101 orientation before requesting an appointment__
+__You must complete the [maker 101 orientation](https://github.com/feebee2/MakerSpaceWiki/wiki/Maker-101-Orientation) before requesting an appointment__
 
 # Appointment Information
 
