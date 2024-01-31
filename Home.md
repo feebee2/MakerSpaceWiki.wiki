@@ -11,7 +11,7 @@ __You must complete the maker 101 orientation before requesting an appointment__
 
 [Glowforge Laser Cutter](https://github.com/feebee2/MakerSpaceWiki/wiki/Glowforge-Laser-Cutter)
 
-Silhouette Cameo Cutting Machine
+[Silhouette Cameo Cutting Machine](https://github.com/feebee2/MakerSpaceWiki/wiki/Silhouette-Cameo-Cutting-Machine)
 
 3D Printers
 
